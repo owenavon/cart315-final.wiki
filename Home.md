@@ -5,7 +5,7 @@ Several play testers found that the player’s velocity increased to rapidly as 
 
 
 ## Hypothesis Question
-Do users expect subsequent levels to reflect the objectives of the prior level? Does creating a new objective per level increase engagement, or create confusion with Inconsistent requests.
+Do users expect subsequent levels to reflect the objectives of the prior level? Does a new objective per level increase engagement, or create confusion by changing the flow?
 
 
 ## Notes from playtest
