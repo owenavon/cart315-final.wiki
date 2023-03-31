@@ -9,7 +9,7 @@ How may users react if the camera moves with the position of the skier? Does thi
 
 
 ## Notes from playtest
-* Most of the play testers found the controller to be creative, and provided a good challenge. One play tester mentioned that the camera moves at a rather quick pace.
+* Most of the play testers found the controller to be creative, and provides a good challenge. One play tester mentioned that the camera moves at a rather quick pace.
 
 * Several play testers suggested that the second level could include more grass patches, perhaps a time limit, and to shorten the overall length of the ski terrain. This will allow the player to perfect the controller movement and keep a high level of engagement.
 
